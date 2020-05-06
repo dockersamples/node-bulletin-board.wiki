@@ -1,0 +1,1 @@
+https://github.com/dockersamples/node-bulletin-board.wiki.git
